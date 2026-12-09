@@ -5,10 +5,10 @@
     "hash": "sha256-BYxize9KlsRrbX3sJZTOg015yk+Wagxh2Ltyc20msMs=",
     "etag": "\"0x8DF5249776DE3DC\"",
     "beta": {
-      "version": "0.22.7.1",
-      "url": "https://github.com/imputnet/helium-linux/releases/download/0.22.7.1/helium-0.22.7.1-arm64_linux.tar.xz",
-      "hash": "sha256-BYxize9KlsRrbX3sJZTOg015yk+Wagxh2Ltyc20msMs=",
-      "etag": "\"0x8DF5249776DE3DC\""
+      "version": "0.23.0.1",
+      "url": "https://github.com/imputnet/helium-linux/releases/download/0.23.0.1/helium-0.23.0.1-arm64_linux.tar.xz",
+      "hash": "sha256-UN+5g+19xqqMc3SUrr0k/d78y7b3oJr3KZ6x5c/Orpc=",
+      "etag": "\"0x8DF551D6A09855D\""
     }
   },
   "x86_64-linux": {
@@ -17,10 +17,10 @@
     "hash": "sha256-eTzO/hwYkCMK3Njaf3styZPrs61gzRdZIc3Fd4IH3M0=",
     "etag": "\"0x8DF5249781D610B\"",
     "beta": {
-      "version": "0.22.7.1",
-      "url": "https://github.com/imputnet/helium-linux/releases/download/0.22.7.1/helium-0.22.7.1-x86_64_linux.tar.xz",
-      "hash": "sha256-eTzO/hwYkCMK3Njaf3styZPrs61gzRdZIc3Fd4IH3M0=",
-      "etag": "\"0x8DF5249781D610B\""
+      "version": "0.23.0.1",
+      "url": "https://github.com/imputnet/helium-linux/releases/download/0.23.0.1/helium-0.23.0.1-x86_64_linux.tar.xz",
+      "hash": "sha256-traWmlGyJzjVmOY1PshsIfTGn5vxMIyjzxi1d63o/CA=",
+      "etag": "\"0x8DF551D6A66585B\""
     }
   },
   "aarch64-darwin": {
@@ -29,10 +29,10 @@
     "hash": "sha256-pDy7HP1OiicCqQ/O826jcVn47X5FCg+Hcjuu5wHZ+YM=",
     "etag": "\"0x8DF5295751912CD\"",
     "beta": {
-      "version": "0.22.7.1",
-      "url": "https://github.com/imputnet/helium-macos/releases/download/0.22.7.1/helium_0.22.7.1_arm64-macos.dmg",
-      "hash": "sha256-pDy7HP1OiicCqQ/O826jcVn47X5FCg+Hcjuu5wHZ+YM=",
-      "etag": "\"0x8DF5295751912CD\""
+      "version": "0.23.0.1",
+      "url": "https://github.com/imputnet/helium-macos/releases/download/0.23.0.1/helium_0.23.0.1_arm64-macos.dmg",
+      "hash": "sha256-2Jls/Uo1OZq8r9l2OdqBszz6xq2pTDztVlifEe3nrTQ=",
+      "etag": "\"0x8DF554793497837\""
     }
   },
   "x86_64-darwin": {
@@ -41,10 +41,10 @@
     "hash": "sha256-lQNHZ0g0GzNv6WvongLLyePvwYyz9U0sR7G90sPBYZQ=",
     "etag": "\"0x8DF52957518EBEE\"",
     "beta": {
-      "version": "0.22.7.1",
-      "url": "https://github.com/imputnet/helium-macos/releases/download/0.22.7.1/helium_0.22.7.1_x86_64-macos.dmg",
-      "hash": "sha256-lQNHZ0g0GzNv6WvongLLyePvwYyz9U0sR7G90sPBYZQ=",
-      "etag": "\"0x8DF52957518EBEE\""
+      "version": "0.23.0.1",
+      "url": "https://github.com/imputnet/helium-macos/releases/download/0.23.0.1/helium_0.23.0.1_x86_64-macos.dmg",
+      "hash": "sha256-Xuh1/d9zlAxyS1XeK+yO+hnK+OAwdjFCU/4snx7ebh0=",
+      "etag": "\"0x8DF55479421F062\""
     }
   }
 }
