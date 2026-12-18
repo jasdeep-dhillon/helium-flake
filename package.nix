@@ -4,6 +4,7 @@
   fetchurl,
   makeWrapper,
   makeBinaryWrapper,
+  _7zz,
   autoPatchelfHook,
   qt6,
   glib,
@@ -61,7 +62,10 @@ stdenv.mkDerivation {
 
   nativeBuildInputs =
     if isDarwin then
-      [ makeBinaryWrapper ]
+      [
+        makeBinaryWrapper
+        _7zz
+      ]
     else if isLinux then
       [
         makeWrapper
@@ -101,8 +105,10 @@ stdenv.mkDerivation {
   ];
 
   dontWrapQtApps = true;
+  dontWrapGApps = true;
 
-  dontFixup = isDarwin;
+  dontStrip = isDarwin;
+  dontPatchShebangs = isDarwin;
 
   # Ignore Qt5 shim, qt5webengine is unmaintained & we're using Qt6
   autoPatchelfIgnoreMissingDeps = optionals isLinux [
@@ -110,13 +116,6 @@ stdenv.mkDerivation {
     "libQt5Gui.so.5"
     "libQt5Widgets.so.5"
   ];
-
-  unpackCmd = optionalString isDarwin /* sh */ ''
-    mnt=$(TMPDIR=/tmp mktemp -d -t nix-XXXXXXXXXX)
-    trap "/usr/bin/hdiutil detach $mnt -force; rm -rf $mnt" EXIT
-    /usr/bin/hdiutil attach -nobrowse -readonly -mountpoint $mnt $curSrc
-    cp --archive $mnt/Helium.app $PWD/
-  '';
 
   sourceRoot = optionalString isDarwin ".";
 
@@ -136,7 +135,7 @@ stdenv.mkDerivation {
       cp --recursive ./* $out/opt/helium/
 
       mkdir --parents $out/bin
-      
+
       mkdir --parents $out/share/applications
       cp $out/opt/helium/helium.desktop $out/share/applications/
 
@@ -150,8 +149,6 @@ stdenv.mkDerivation {
 
     runHook postInstall
   '';
-
-  
   preFixup = optionalString isLinux /* sh */ ''
     gappsWrapperArgs+=(
       --prefix LD_LIBRARY_PATH : "${
